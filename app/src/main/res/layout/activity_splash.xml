@@ -5,11 +5,10 @@
     android:layout_height="match_parent"
     android:background="@color/splash_bg">
 
-    <!-- ЛОГОТИП (ЗАМЕНИШЬ ЗДЕСЬ) -->
     <ImageView
         android:id="@+id/ivLogo"
-        android:layout_width="120dp"
-        android:layout_height="120dp"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
         android:src="@drawable/ic_logo_placeholder"
         app:layout_constraintBottom_toTopOf="@+id/tvTitle"
         app:layout_constraintEnd_toEndOf="parent"

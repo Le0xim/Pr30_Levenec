@@ -33,9 +33,11 @@ public class MainActivity extends AppCompatActivity {
         });
 
         // --- ОБРАБОТКА КНОПОК ---
-        findViewById(R.id.btnLogin).setOnClickListener(v ->
-                Toast.makeText(this, "Logging in...", Toast.LENGTH_SHORT).show()
-        );
+        findViewById(R.id.btnLogin).setOnClickListener(v -> {
+            // Переход на главный экран Landing
+            startActivity(new android.content.Intent(MainActivity.this, LandingActivity.class));
+            finish(); // Закрываем логин, чтобы назад нельзя было вернуться
+        });
 
         findViewById(R.id.btnGoogle).setOnClickListener(v ->
                 Toast.makeText(this, "Google Login", Toast.LENGTH_SHORT).show()

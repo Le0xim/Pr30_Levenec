@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Pr30_Levenec">
 
-        <!-- Загрузка (Только вертикально) -->
+
         <activity
             android:name=".SplashActivity"
             android:exported="true"
@@ -40,6 +40,22 @@
             android:exported="false"
             android:screenOrientation="portrait" />
 
+        <activity
+            android:name=".LandingActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ScheduleActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".SuccessActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".SideMenuActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
     </application>
 
 </manifest>
